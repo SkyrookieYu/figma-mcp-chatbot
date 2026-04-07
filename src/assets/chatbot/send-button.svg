@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="send-button" clip-path="url(#clip0_0_30)">
+<circle id="send-bk" cx="26" cy="26" r="26" fill="var(--fill-0, #A1BEFF)"/>
+<path id="send" d="M36.4104 13.1068C37.8731 12.5971 39.2783 13.9985 38.7672 15.4572L30.2372 39.7653C29.6829 41.3418 27.4802 41.4308 26.8007 39.9045L22.6847 30.6695L28.4779 24.8904C28.6686 24.6863 28.7725 24.4163 28.7675 24.1373C28.7626 23.8583 28.6493 23.5922 28.4515 23.3949C28.2536 23.1976 27.9867 23.0846 27.707 23.0796C27.4273 23.0747 27.1566 23.1783 26.9519 23.3685L21.1572 29.1461L11.8973 25.0412C10.367 24.362 10.4577 22.1667 12.037 21.6139L36.4104 13.1068Z" fill="var(--fill-0, white)"/>
+</g>
+<defs>
+<clipPath id="clip0_0_30">
+<rect width="52" height="52" fill="white"/>
+</clipPath>
+</defs>
+</svg>
